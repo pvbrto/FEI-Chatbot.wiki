@@ -3,7 +3,7 @@
 ## 1. Listagem das Interações
 
 1. saudação:
-Padrões de entrada: "Ola", "Opa", "Oi", "tudo bem", "como vai".
+Padrões de entrada: "Ola", "Opa", "Oi", "tudo bem", "como vai". <br/>
 Respostas: "Oi", "Olá".
 Descrição: Essa intenção é acionada quando o usuário cumprimenta o chatbot. O objetivo é responder de forma amigável e iniciar a interação.
 
